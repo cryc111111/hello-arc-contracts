@@ -1,0 +1,10 @@
+{
+  "network": "Arc Testnet",
+  "chainId": 5042002,
+  "contract": "Counter",
+  "deployer": "0x89AD0EDC173536284bbdeA086a1F6B5793FC40aA",
+  "address": "0x59f94620FE43f7a001D0FcE8435Ab154C4Bb655e",
+  "transactionHash": "0x8ba7d2ee28d9694f9679d0f7784278067ce189371aac4043989d3c4950d012de",
+  "blockNumber": 49938026,
+  "gasUsed": 156813
+}

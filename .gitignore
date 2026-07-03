@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.secrets/
+*.key
+*.pem
+*.keystore
+cache/
+out/
+broadcast/
